@@ -13,7 +13,7 @@
     "auto-text-size": "^0.2.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "framer-motion": "^14.14.0",
+    "framer-motion": "^15.0.2",
     "lucide-react": "^1.90.0",
     "mapbox-gl": "^3.37.0",
     "mini-svg-data-uri": "^1.4.4",
