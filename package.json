@@ -13,8 +13,8 @@
     "auto-text-size": "^0.2.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "framer-motion": "^14.14.0",
-    "lucide-react": "^1.90.0",
+    "framer-motion": "^15.0.2",
+    "lucide-react": "^1.91.0",
     "mapbox-gl": "^3.37.0",
     "mini-svg-data-uri": "^1.4.4",
     "next": "^16.5.1",
@@ -42,7 +42,6 @@
     "typescript": "^6.0.3"
   },
   "overrides": {
-    "minimatch@10": "11.0.5",
     "postcss-selector-parser@6": "6.1.6"
   }
 }
